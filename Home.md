@@ -23,8 +23,6 @@ We extracted short term features (zero crossing rate, energy, entropy of energy,
 
 ### Alignment with transcript
 
-[[images/transcripts.png]]
-
 Since files with aligned transcripts included the timing in units corresponding to 10 ms, we were able to precisely extract features corresponding to single words from transcripts.  All frames containing no words and described as 'silence', 'breathing', 'laughter' etc., were excluded from the data. 
 
 [[images/words_audio.png]]
