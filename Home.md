@@ -52,9 +52,7 @@ All the LSTM layers we used are bidirectional, meaning that they do the forward 
 
 For the sake of comparing the performance of multi-modal architecture with learning on audio or texts only, the model can also be run in variants in which the streams are not concatenated and the output of LSTM 2 / LSTM 3 is regressed directly on the prediction vector.
 
-## EXPERIMENTS AND PRELIMINARY RESULTS
-
-## DISCUSSION
+## EXPERIMENTS AND DISCUSSION
 
 Experiments conducted as a part of the project were a good lesson on training a recurrent network. 
 One problem, that everyone is likely to face while working with LSTM nets, is the one of overfitting. This mean learning to perfectly represent the training data but failing to generalize (performing poorly on previously unseen data). Even with a small learning rate and dropout for the regularization of the network, it may be difficult to train if the data set is not big enough.
