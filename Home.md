@@ -26,7 +26,7 @@ We extracted short term features (zero crossing rate, energy, entropy of energy,
 
 Since files with aligned transcripts included the timing in units corresponding to 10 ms, we were able to precisely extract features corresponding to single words from transcripts.  All frames containing no words and described as 'silence', 'breathing', 'laughter' etc., were excluded from the data. 
 
-[[images/word_audio.png]]
+[[images/words_audio.png]]
 
 We excluded all the words that lasted more than 600 ms. This meant discarding some 2.6 % of spoken words and, since a typical speech speed is estimated to be 225 words per minute - meaning a mean duration of a word (excluding pauses) about 266 ms and a slow speech 100 words per minute - with one word lasting 600 ms, seemed to be a valid cut-off for getting rid of possibly misaligned words. Importantly, there was not a single word completely lost in the procedure - all of the rejected words had also 'shorter' realizations that were kept.
 Similarly, we restricted the number of words in the sentence. Since the sentence length distribution had a long tail of outliers, we decided to keep sentences not longer than 25 words in order to decrease the computation time. This resulted in  using 88 % of the data for the further analysis.
